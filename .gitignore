@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Datos / índice vectorial
+backend/data/
+*.sqlite3
+
+# Secretos
+.env
+backend/.env
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Modelos descargados (caché de sentence-transformers / HF)
+.cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

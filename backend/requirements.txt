@@ -1,0 +1,29 @@
+# --- Core API ---
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+python-multipart==0.0.18
+
+# --- Embeddings locales + vector store ---
+sentence-transformers==3.3.1
+chromadb==0.5.23
+
+# --- Parsers de documentos ---
+pypdf==5.1.0
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+requests==2.32.3
+
+# --- Enriquecimiento local ---
+yake==0.4.8
+
+# --- Proveedores LLM ---
+openai==1.57.4
+google-generativeai==0.8.3
+
+# --- (Opcional) Mejor reconocimiento de entidades con spaCy ---
+# Instalación opcional para NER de mayor calidad:
+#   pip install spacy==3.8.2
+#   python -m spacy download es_core_news_sm
+# Si no se instala, el backend usa un fallback heurístico automáticamente.
